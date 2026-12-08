@@ -1,4 +1,4 @@
-# 🍽 MEEKA's Café and Restaurant
+# 🍽 Sabeh Café and Restaurant
 
 A full-stack website for **MEEKA's Café and Restaurant** — built to bring the restaurant online with a beautiful customer-facing website and an internal staff management system.
 
@@ -47,7 +47,7 @@ A full-stack website for **MEEKA's Café and Restaurant** — built to bring the
 ## 🗂 Project structure
 
 ```
-meeka-s-cafe-and-restaurant/
+sabeh-cafe-and-restaurant/
 │
 ├── index.html
 ├── menu.html
@@ -97,7 +97,7 @@ meeka-s-cafe-and-restaurant/
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/kok-tech-web/meeka-s-cafe-and-restaurant.git
+   git clone https://github.com/kok-tech-web/sabeh-cafe-and-restaurant.git
    ```
 2. Open the folder in VS Code
 3. Right click `index.html` → **Open with Live Server**
@@ -125,7 +125,7 @@ This project uses a **fork and pull request** workflow.
 
 ## 📍 About the restaurant
 
-**MEEKA's Café and Restaurant** is located in Addiss Ababa, Ethiopia. Known for its warm atmosphere, fresh daily ingredients, and signature combo platters unique to MEEKA's — not found anywhere else.
+**Sabeh Café and Restaurant** is located in Addiss Ababa, Ethiopia. Known for its warm atmosphere, fresh daily ingredients, and signature combo platters unique to Sabeh — not found anywhere else.
 
 ---
 
